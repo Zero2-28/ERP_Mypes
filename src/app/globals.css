@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-marino: #112d42;
+  --color-marino-claro: #e3ebf2;
+  --color-accion: #087f78;
+  --color-accion-oscuro: #066660;
+  --color-accion-suave: #e2f1ef;
+  --color-fondo: #edf2f6;
+  --color-tinta: #15232f;
+  --color-suave: #566876;
+  --color-linea: #d8e1e9;
+  --color-fila: #f6f9fb;
+  --color-peligro: #b42318;
+  --color-peligro-suave: #fdecea;
+  --color-kipu: #f6c343; /* el amarillo es solo para Kipu */
+}
+
+/* En el proyector (1920 px) todo crece un poco para leerse desde lejos. */
+@media (min-width: 1800px) {
+  html {
+    font-size: 17.5px;
+  }
+}
+
+@layer components {
+  .tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+  .tabla th {
+    text-align: left;
+    font-weight: 500;
+    font-size: 0.8125rem;
+    color: var(--color-suave);
+    background: var(--color-fila);
+    padding: 0.625rem 1rem;
+    border-bottom: 1px solid var(--color-linea);
+    white-space: nowrap;
+  }
+  .tabla td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--color-linea);
+    vertical-align: middle;
+  }
+  .tabla tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .tabla tbody tr:hover td {
+    background: var(--color-fila);
+  }
+  .tabla .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .campo {
+    height: 2.75rem;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid #c3d0db;
+    background: white;
+    padding: 0 0.75rem;
+    font-size: 1rem;
+    color: var(--color-tinta);
+  }
+  .campo:focus {
+    outline: 2px solid var(--color-accion);
+    outline-offset: 1px;
+    border-color: var(--color-accion);
+  }
+}
+
+/* Kipu: parpadea y se mueve apenas. */
+@keyframes kipu-flotar {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+@keyframes kipu-parpadeo {
+  0%,
+  93%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes kipu-cordon {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+.kipu-cuerpo {
+  animation: kipu-flotar 3.6s ease-in-out infinite;
+}
+.kipu-ojo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kipu-parpadeo 4.8s infinite;
+}
+.kipu-cordon {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: kipu-cordon 3.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kipu-cuerpo,
+  .kipu-ojo,
+  .kipu-cordon {
+    animation: none;
+  }
+}
