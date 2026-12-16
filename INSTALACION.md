@@ -1,6 +1,6 @@
-# Guía de instalación de ejemploERP
+# Guía de instalación de NOVA ERP
 
-Esta guía te lleva desde cero hasta tener ejemploERP funcionando en tu computadora.
+Esta guía te lleva desde cero hasta tener NOVA ERP funcionando en tu computadora.
 Toma unos 10 minutos. Solo necesitas internet para los pasos 1 a 3; después la app funciona sin conexión.
 
 ---
@@ -162,5 +162,6 @@ Borra la carpeta `node_modules` y vuelve a ejecutar `npm install`. Si sigue fall
 | `data/` | La base de datos local; se crea con `npm run db:reset` o al abrir la app |
 | `.env*` | Variables privadas (este proyecto no las necesita) |
 | `.claude/`, `skills-lock.json`, `.github/modernize/` | Herramientas locales de IA y del editor; no hacen falta para ejecutar la app |
+| Otros archivos `.md` | Notas internas del equipo; solo se suben este archivo y el README |
 
-Más información del proyecto en el [README](README.md) y en [docs/REQUISITOS.md](docs/REQUISITOS.md).
+Más información del proyecto en el [README](README.md).

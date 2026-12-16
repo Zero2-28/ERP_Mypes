@@ -1,4 +1,4 @@
-# ejemploERP
+# NOVA ERP
 
 Maqueta funcional de un **ERP web para mipymes peruanas**, con un asistente llamado **Kipu**.
 Hecha para una exposición en clase: muestra cómo un sistema integrado conecta ventas, inventario,
@@ -52,8 +52,7 @@ De los 20 módulos de un ERP, esta maqueta tiene:
 - **Básicos:** M03 Maestro de terceros, M07 Caja y tesorería, M18 Reportes e inteligencia de negocio.
 - **Planificados:** los 14 restantes (compras, contabilidad, tributación, recursos humanos, seguridad y otros).
 
-No tiene inicio de sesión ni emite comprobantes electrónicos ante SUNAT. El detalle de cada requisito
-y el siguiente paso están en [docs/REQUISITOS.md](docs/REQUISITOS.md).
+No tiene inicio de sesión ni emite comprobantes electrónicos ante SUNAT.
 
 ## Tecnologías
 
@@ -96,5 +95,4 @@ queden con fechas de ese día. Los detalles y la solución de problemas están e
 | `src/lib` | Base de datos, datos de ejemplo, operaciones (venta y cobro) y consultas |
 | `src/kipu` | `motor.ts` con `responder(pregunta)`, guías paso a paso y el personaje |
 | `scripts/db-reset.mjs` | Reinicio de los datos de ejemplo |
-| `docs/REQUISITOS.md` | Requisitos funcionales y no funcionales con su estado |
 | `INSTALACION.md` | Guía de instalación paso a paso |

@@ -18,9 +18,9 @@ export function Navegacion() {
   return (
     <aside className="bg-marino text-white md:fixed md:inset-y-0 md:left-0 md:flex md:w-64 md:flex-col">
       <div className="flex items-center gap-3 px-5 pt-5 pb-3 md:px-6 md:pt-7 md:pb-8">
-        <span className="grid size-9 place-items-center rounded-lg bg-accion text-lg font-semibold">e</span>
+        <span className="grid size-9 place-items-center rounded-lg bg-accion text-lg font-semibold">N</span>
         <div className="leading-tight">
-          <p className="text-[1.0625rem] font-semibold tracking-tight">ejemploERP</p>
+          <p className="text-[1.0625rem] font-semibold tracking-tight">NOVA ERP</p>
           <p className="text-[0.8125rem] text-white/65">Comercial Ejemplo S.A.C.</p>
         </div>
       </div>

@@ -36,6 +36,11 @@ yarn-error.log*
 *.db-wal
 *.db-shm
 
+# documentos internos: solo se suben README.md e INSTALACION.md
+*.md
+!/README.md
+!/INSTALACION.md
+
 # herramientas locales de IA y del editor (no hacen falta para ejecutar la app)
 /.claude/
 skills-lock.json

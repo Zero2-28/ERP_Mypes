@@ -9,7 +9,7 @@ import { PREGUNTAS } from "@/kipu/motor";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "ejemploERP · Comercial Ejemplo S.A.C.",
+  title: "NOVA ERP · Comercial Ejemplo S.A.C.",
   description: "Maqueta de ERP web para mipymes peruanas, con el asistente Kipu.",
 };
 
